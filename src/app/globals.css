@@ -149,7 +149,7 @@ body {
 
 /* Slim, violet scrollbar for contained lists such as the certificate viewer. */
 .theme-scrollbar {
-  scrollbar-color: var(--color-primary) rgb(14 11 29 / 0.7);
+  scrollbar-color: #62477f rgb(14 11 29 / 0.7);
   scrollbar-width: thin;
   scrollbar-gutter: stable;
 }
@@ -169,12 +169,12 @@ body {
   min-height: 44px;
   border: 2px solid transparent;
   border-radius: 999px;
-  background: linear-gradient(180deg, var(--color-accent), var(--color-primary));
+  background: linear-gradient(180deg, #755993, #594174);
   background-clip: padding-box;
 }
 
 .theme-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #dccbff, var(--color-accent));
+  background: linear-gradient(180deg, #9475b5, #755993);
   background-clip: padding-box;
 }
 
