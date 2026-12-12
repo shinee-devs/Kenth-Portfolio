@@ -161,7 +161,7 @@ export function CertificateViewer({ groups }: { groups: CertificateGroup[] }) {
         <ul
           aria-label={`${group.label} list`}
           onKeyDown={onKeyDown}
-          className="flex max-h-72 flex-col gap-1.5 overflow-y-auto rounded-2xl border border-line bg-card/40 p-2 lg:max-h-[34.5rem]"
+          className="theme-scrollbar flex max-h-72 flex-col gap-1.5 overflow-y-auto overscroll-contain rounded-2xl border border-line bg-card/40 p-2 lg:max-h-[34.5rem]"
         >
           {items.map((item, itemIndex) => {
             const active = item.id === current.id;

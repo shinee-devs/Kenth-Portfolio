@@ -147,6 +147,41 @@ body {
   font-family: var(--font-sans);
 }
 
+/* Slim, violet scrollbar for contained lists such as the certificate viewer. */
+.theme-scrollbar {
+  scrollbar-color: var(--color-primary) rgb(14 11 29 / 0.7);
+  scrollbar-width: thin;
+  scrollbar-gutter: stable;
+}
+
+.theme-scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+
+.theme-scrollbar::-webkit-scrollbar-track {
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: rgb(14 11 29 / 0.7);
+  background-clip: padding-box;
+}
+
+.theme-scrollbar::-webkit-scrollbar-thumb {
+  min-height: 44px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--color-accent), var(--color-primary));
+  background-clip: padding-box;
+}
+
+.theme-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #dccbff, var(--color-accent));
+  background-clip: padding-box;
+}
+
+.theme-scrollbar::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
 ::selection {
   background: var(--color-primary);
   color: #fff;
